@@ -1,0 +1,111 @@
+/* Student Registration Page Styling */
+
+.reg-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.reg-card {
+  width: 430px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.15);
+}
+
+.reg-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+}
+
+.reg-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+  background: #f7f7f7;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.reg-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.reg-icon {
+  font-size: 18px;
+  margin-right: 10px;
+  color: #555;
+}
+
+.capture-btn {
+  background: #1e40af;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.capture-btn:hover {
+  background: #1e3a8a;
+}
+
+.captured-preview {
+  display: block;
+  width: 160px;
+  height: 150px;
+  border-radius: 10px;
+  margin: 0 auto 10px;
+  border: 3px solid #333;
+}
+
+.reg-btn {
+  width: 100%;
+  background: #14b8a6;
+  color: white;
+  padding: 13px;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.reg-btn:hover {
+  background: #0d9488;
+}
+
+.reg-bottom-text {
+  margin-top: 15px;
+  text-align: center;
+  color: #555;
+}
+
+.reg-link {
+  color: #1e40af;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.reg-link:hover {
+  text-decoration: underline;
+}

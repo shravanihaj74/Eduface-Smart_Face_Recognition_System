@@ -1,0 +1,7 @@
+flask
+flask-cors
+pymongo
+numpy
+opencv-python
+pillow
+scikit-learn

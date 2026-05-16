@@ -1,0 +1,214 @@
+/* ——————————————————
+   GENERAL
+—————————————————— */
+.edu-landing {
+  font-family: Inter, Arial;
+  background: #f9fbff;
+  color: #0f172a;
+}
+
+/* ——————————————————
+   NAVBAR
+—————————————————— */
+.edu-navbar {
+  position: sticky;
+  top: 0;
+  background: white;
+  backdrop-filter: blur(10px);
+  padding: 12px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.edu-navbar-inner {
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.edu-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edu-logo {
+  width: 42px;
+}
+
+.edu-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0b3b6f;
+}
+
+.edu-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #1e3a8a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-cta {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ——————————————————
+   HERO SECTION
+—————————————————— */
+.edu-hero {
+  display: grid;
+  grid-template-columns: 1fr 450px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 20px;
+  gap: 10px;
+}
+
+.edu-hero-title {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.accent {
+  color: #2563eb;
+}
+
+.edu-hero-sub {
+  font-size: 16px;
+  color: #475569;
+  margin: 16px 0;
+  max-width: 550px;
+}
+
+.edu-hero-ctas {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  background: white;
+}
+
+.hero-image {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* ——————————————————
+   ABOUT SECTION
+—————————————————— */
+.edu-about {
+  max-width: 900px;
+  margin: 20px auto 40px;
+  text-align: center;
+ 
+}
+
+.edu-about h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #0b2b55;
+}
+
+.edu-about p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ——————————————————
+   FEATURES SECTION
+—————————————————— */
+.edu-features {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.feature-card img {
+  width: 70px;
+  margin-bottom: 12px;
+}
+
+/* ——————————————————
+   FOOTER
+—————————————————— */
+.edu-footer {
+  margin-top: 40px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-links a {
+  margin-left: 15px;
+  color: #64748b;
+  text-decoration: none;
+}
+
+/* ——————————————————
+   RESPONSIVE FIXES
+—————————————————— */
+@media (max-width: 900px) {
+  .edu-features {
+    grid-template-columns: 1fr 1fr;
+  }
+  .edu-hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-image {
+    max-width: 350px;
+    margin: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .edu-features {
+    grid-template-columns: 1fr;
+  }
+}

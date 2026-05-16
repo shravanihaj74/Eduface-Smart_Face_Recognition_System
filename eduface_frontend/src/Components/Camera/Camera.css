@@ -1,0 +1,54 @@
+.camera-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.camera-title {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.camera-video {
+  width: 400px;
+  max-width: 90%;
+  border-radius: 10px;
+  border: 2px solid #555;
+}
+
+.camera-buttons {
+  margin-top: 15px;
+}
+
+.camera-buttons button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 7px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.camera-buttons button:hover {
+  background: #555;
+}
+
+.captured-image {
+  width: 300px;
+  height: 250px;
+  border-radius: 10px;
+  border: 3px solid #333;
+}
+
+.back-btn {
+  margin-top: 20px;
+  background: #444;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 6px;
+}
+
+.back-btn:hover {
+  background: #222;
+}

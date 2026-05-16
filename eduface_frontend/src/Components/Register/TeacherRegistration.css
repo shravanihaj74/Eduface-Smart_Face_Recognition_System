@@ -1,0 +1,92 @@
+.teacher-reg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background: #f2f4f7;
+  padding: 0;
+  margin: 0;
+}
+
+.teacher-reg-box {
+  width: 420px;               /* FIXED WIDTH */
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+}
+
+.input-group .icon {
+  font-size: 18px;
+  color: #777;
+  margin-right: 12px;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #333;
+}
+
+.photo-group {
+  justify-content: space-between;
+}
+
+.capture-btn {
+  background: #007bff;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.register-btn {
+  width: 100%;
+  background: #28a745;
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.register-btn:hover {
+  background: #1e7e34;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 15px;
+  color: #444;
+}
